@@ -79,7 +79,7 @@ The interface is organized into a **persistent Left Sidebar** (displaying tonigh
 
 #### Theme Support — Red Night Vision Mode
 Click **Night Vision** in the top-right bar during field sessions to switch the entire interface to deep red-adapted contrast:
-<img width="1911" height="997" alt="Red Night Vision Theme" src="https://github.com/user-attachments/assets/10aad23c-32dd-4980-a71c-6f503e2ecbcd" />
+<img alt="Red Night Vision Theme" src="https://github.com/user-attachments/assets/10aad23c-32dd-4980-a71c-6f503e2ecbcd" />
 
 ---
 
