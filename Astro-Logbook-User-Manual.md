@@ -75,7 +75,7 @@ The interface is organized into a **persistent Left Sidebar** (displaying tonigh
 3. **Target Planner** (Multi-Rig Recommendations, DSS2 Framing & Exports)
 
 #### Theme Support — Default Dark Cockpit
-<img width="1908" height="995" alt="Default Dark Cockpit Theme" src="https://github.com/user-attachments/assets/46717b68-906d-4b42-b6ca-20c75ae8775c" />
+<img alt="Default Dark Cockpit Theme" src="https://github.com/user-attachments/assets/46717b68-906d-4b42-b6ca-20c75ae8775c" />
 
 #### Theme Support — Red Night Vision Mode
 Click **Night Vision** in the top-right bar during field sessions to switch the entire interface to deep red-adapted contrast:
@@ -101,7 +101,7 @@ Switch to the **Target Planner** tab and click **`Download Local CSV`** once. Th
 
 Open the **`Equipment & Rigs`** tab to define your imaging gear. Defining your rigs *before* scanning allows AstroLogbook to automatically match FITS headers (`INSTRUME` and `TELESCOP`) to the right setup.
 
-<img width="1902" height="984" alt="Equipment and Rig Management" src="https://github.com/user-attachments/assets/768f0bf9-1796-43b6-a0d8-59a818811372" />
+<img alt="Equipment and Rig Management" src="https://github.com/user-attachments/assets/768f0bf9-1796-43b6-a0d8-59a818811372" />
 
 1. **Optics / Telescopes:** Add each telescope or lens with its native **Focal Length (mm)**, **Aperture (mm)**, and **Reducer/Barlow Factor** (e.g., `0.8` for a 0.8x reducer, `1.0` for native). Effective focal length is calculated automatically.
 2. **Cameras (OSC / Mono):** Enter **Sensor Width (px)**, **Height (px)**, **Pixel Size (µm)**, and check **`Mono (LRGB/SHO)`** for monochrome sensors (or leave unchecked for One-Shot Color sensors).
@@ -132,7 +132,7 @@ Click **`+ Scan FITS Folder`** in the top navigation bar and select any root dir
 
 Once imported, switch to the **`Session Logbook`** tab to explore and fine-tune your archive.
 
-<img width="1451" height="882" alt="Portfolio and Session Management" src="https://github.com/user-attachments/assets/a32ff1d0-7671-4cc6-91ec-fd460df618b9" />
+<img alt="Portfolio and Session Management" src="https://github.com/user-attachments/assets/a32ff1d0-7671-4cc6-91ec-fd460df618b9" />
 
 #### Portfolio List (Left Pane)
 * **Search & Filter:** Filter targets instantly by catalog ID, friendly name, or 3-letter object type acronym (`Nbl`, `Glx`, `SNR`, `PlN`, `OCl`, `GCl`, `Exo`, `Str`), or filter by project status (`All Status`, `In Progress`, `Completed`, `Planned`).
@@ -155,7 +155,7 @@ Selecting a target displays its **Integration by Filter Channel** stacked bar (s
 
 Open the **`Target Planner`** tab to build an optimized imaging schedule for tonight or any future date.
 
-<img width="1908" height="993" alt="Smart Multi-Rig Night Planner" src="https://github.com/user-attachments/assets/831cc3ab-dfdf-4ad9-8618-154979a6004d" />
+<img alt="Smart Multi-Rig Night Planner" src="https://github.com/user-attachments/assets/831cc3ab-dfdf-4ad9-8618-154979a6004d" />
 
 #### 1. Configure Night Parameters & Active Rigs
 * Choose your **Night Date** (use `◄` / `►` to step day-by-day), verify **Lat / Lon**, and set **Min Alt (°)**.
@@ -173,18 +173,18 @@ The planner computes astronomical darkness (`Sun alt <= -18°`), altitude curves
 * **Source Badges:** Distinguishes new `Catalog` objects from existing `Portfolio • X.Xh` targets.
 * **Single-click** any target to preview its framing; **double-click** (or right-click to pick a specific rig) to add it to **Tonight's Acquisition Plan**.
 
-<img width="1455" height="880" alt="Night Plan Sequence and Rig Assignment" src="https://github.com/user-attachments/assets/b56d0738-e011-44b4-a383-2ef31ea4da9e" />
+<img alt="Night Plan Sequence and Rig Assignment" src="https://github.com/user-attachments/assets/b56d0738-e011-44b4-a383-2ef31ea4da9e" />
 
 #### 3. DSS2 Real-Sky Framing Assistant
 Click any candidate or planned item to load a **DSS2 color sky survey** cutout centered on the target's J2000 coordinates (with automatic offline star-field fallback if disconnected), overlaid with your rig's exact sensor rectangle:
 * Drag the **Camera Rotation (`0°–359°`)** slider to test framing orientation and check field-of-view coverage.
 
-<img width="603" height="603" alt="DSS2 Framing Preview and Camera Rotation" src="https://github.com/user-attachments/assets/54dbc4c8-472e-41c2-b090-4e58fdac621c" />
+<img alt="DSS2 Framing Preview and Camera Rotation" src="https://github.com/user-attachments/assets/54dbc4c8-472e-41c2-b090-4e58fdac621c" />
 
 #### 4. Night Conditions Sidebar & Sequence Export
 Keep an eye on the persistent left sidebar for real-time lunar illumination, cloud cover forecast, minimum temperature, max wind speed, and exact UTC astronomical dusk/dawn times:
 
-<img width="272" height="769" alt="Lunar Ephemeris, Weather and Darkness Sidebar" src="https://github.com/user-attachments/assets/d955a575-e411-41a3-abd0-9bff19476468" />
+<img alt="Lunar Ephemeris, Weather and Darkness Sidebar" src="https://github.com/user-attachments/assets/d955a575-e411-41a3-abd0-9bff19476468" />
 
 Once your sequence order, assigned rigs, and filter wheel selections are finalized in **Tonight's Acquisition Plan**, export locally with one click:
 * **`+ Save to Logbook`:** Logs the planned sessions directly into your local database under `Planned` status.
