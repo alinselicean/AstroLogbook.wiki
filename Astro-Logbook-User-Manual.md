@@ -99,7 +99,7 @@ Switch to the **Target Planner** tab and click **`Download Local CSV`** once. Th
 
 ### Step 2: Setting Up Optics, Cameras, Filters & Rigs
 
-Open the **`Equipment & Rigs`** tab to define your imaging gear. Defining your rigs *before* scanning allows AstroLogbook to automatically match FITS headers (`INSTRUME` and `TELESCOP`) to the right setup.
+Open the **`Equipment & Rigs`** tab to define your imaging gear. Defining your rigs *before* scanning allows AstroLogbook to automatically try to match FITS headers (`INSTRUME` and `TELESCOP`) to the right setup.
 
 <img alt="Equipment and Rig Management" src="https://github.com/user-attachments/assets/768f0bf9-1796-43b6-a0d8-59a818811372" />
 
