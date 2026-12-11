@@ -245,7 +245,7 @@ AstroLogbook/
 
 ## 🗺️ Roadmap & Planned Improvements
 
-* [ ] **External Drive Volume Label Tracking (`disk_label`):** Capture and store the OS volume label (e.g., `ASTRO_ARCHIVE_01`) alongside `folder_path` during FITS scanning. If an external USB drive is unplugged or remounted under a different drive letter with a mismatched volume label, display a clear warning badge and assist in relinking the root path.
+* [X] **External Drive Volume Label Tracking (`disk_label`):** Capture and store the OS volume label (e.g., `ASTRO_ARCHIVE_01`) alongside `folder_path` during FITS scanning. If an external USB drive is unplugged or remounted under a different drive letter with a mismatched volume label, display a clear warning badge and assist in relinking the root path.
 * [ ] **Batch Session Editing:** Multi-select sessions in a target's logbook table to reassign rigs or filters in bulk.
 * [ ] **Custom Horizon Profile:** Import local horizon altitude masks (`.hrz`) so target visibility windows account for trees, rooftops, or mountains.
 * [ ] **FITS Header Inspector Modal:** Quick preview of full FITS header keywords (`GAIN`, `OFFSET`, `CCD-TEMP`, `FOCALLEN`, `XPIXSZ`) directly from a session row.
